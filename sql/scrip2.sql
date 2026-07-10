@@ -1,1 +1,1 @@
-"select * from college;" 
+"select * from school;" 
